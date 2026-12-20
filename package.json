@@ -45,7 +45,8 @@
     "test:unit": "c8 --reporter=text --reporter=html --report-dir=coverage node --import=tsx --test",
     "build": "rm -rf dist && tsc --project tsconfig.build.json",
     "compile-docs": "node ./dist/bin/compile-typescript-docs.js",
-    "prepublishOnly": "npm-run-all -s build compile-docs"
+    "prepublishOnly": "npm-run-all -s build compile-docs",
+    "prepare": "npm run build"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
